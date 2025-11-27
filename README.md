@@ -1,5 +1,15 @@
-## Hi there 👋
+## Hi, I'm @DrShadez, or Ronen Maji
+---
+- I'm currently a 1st year student at UMD College Park
+- I'm interested in backend software development, machine learning, and robotics
+- You can reach me at ronen.maji@gmail.com
 
+## Previous Projects
+--- 
+- [`Focus Focus`](https://github.com/bella7898/chromexe) a browser extension designed to keep students off distracting websites, and on task. Won Most Practical Award at VSHacks 2022.
+---
+- [`InstaDiagnose`](https://github.com/RiddSarav/hackathonProject) a website that takes in a user's physical demographics and different symptoms, and then accurately diagnoses them with an ailment.
+---
 <!--
 **DrShadez/DrShadez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
