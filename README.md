@@ -10,6 +10,8 @@
 ---
 - [`InstaDiagnose`](https://github.com/RiddSarav/hackathonProject) a website that takes in a user's physical demographics and different symptoms, and then accurately diagnoses them with an ailment.
 ---
+- [`Bounty Board`](https://github.com/DrShadez/bouty-board) a job finder website that links people with tasks around the neighborhood, with task takers that can take upon these tasks from a bounty board of sorts. The task givers screen users, and  details are encrypted and private.
+---
 <!--
 **DrShadez/DrShadez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
